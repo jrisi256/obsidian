@@ -7,7 +7,7 @@ author:
   - Joshua B. Grubbs
 year: 2026
 journal: Journal for the Scientific Study of Religion
-type: Article
+type: article
 study type: Quantitative
 sample size:
   - "704"
@@ -29,7 +29,6 @@ main independent variable(s):
   - Christian Nationalism
 hypotheses supported?: Yes
 ---
-[Zotero entry](zotero://select/items/@perryChristianNationalismAntisocial2026)
 **Tags**: #paper_belief_demons_trump_support #christian_nationalism #views_on_kingdom_of_god
 ## Abstract
 

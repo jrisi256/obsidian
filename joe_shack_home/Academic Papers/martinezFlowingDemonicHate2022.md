@@ -6,7 +6,7 @@ author:
   - Joseph O. Baker
 year: 2022
 journal: Journal for the Scientific Study of Religion
-type: Article
+type: article
 study type: Quantitative
 sample size:
   - "1197"
@@ -27,7 +27,6 @@ main independent variable(s):
   - Belief in supernatural evil
 hypotheses supported?: Yes
 ---
-[Zotero entry](zotero://select/items/@martinezFlowingDemonicHate2022)
 **Tags**: #spiritual_warfare #belief_in_demons #paper_belief_demons_trump_support #immigration 
 ## Abstract
 Prior research has found that different aspects of religion (such as service attendance and fundamentalism) have significant and varying effects on public attitudes about immigration. We identify an important but understudied aspect of how religion connects to immigration attitudes: beliefs about the reality of supernatural evil (e.g., Satan, hell, and demons). Using a national sample of Americans, we find that greater belief in supernatural evil is a strong and consistent predictor of more restrictive views of immigration, even after controlling for other dimensions of religiosity, sociodemographics, and political characteristics. Overall, beliefs about religious evil are the aspect of religion with the strongest connection to views of immigration. Consequently, consideration of religious evil is integral to understanding how religion influences public attitudes about immigration.

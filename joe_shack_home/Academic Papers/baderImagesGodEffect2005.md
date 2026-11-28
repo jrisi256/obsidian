@@ -5,7 +5,7 @@ author:
   - Paul Froese
 year: 2005
 journal: Interdisciplinary Journal of Research on Religion
-type: Article
+type: article
 study type: Quantitative
 sample size:
   - "2739"
@@ -33,7 +33,6 @@ main independent variable(s):
   - Nature of belief in God
 hypotheses supported?: Yes
 ---
-[Zotero entry](zotero://select/items/@baderImagesGodEffect2005)
 **Tags**: #belief_in_god #paper_belief_demons_trump_support 
 ## Abstract
 Social scientists often explain religious effects in terms of religious group affiliations. Typically, researchers identify religious groups by denomination or some broader popular categorization, such as “fundamentalist” or “evangelical.” To capture religious differences more effectively, Steensland et al. (2000) propose an intricate classification of American denominations that takes into account the theology and historical development of various American religious traditions to predict individual attitudes and behaviors. We believe that equal care and attention should be devoted to the development of key measures of belief that may cross denominational lines. In this article, we propose one such measure: personal conceptions or images of God. Our simple measure of conceptions of God predicts church attendance rates, belief in biblical literalism, political party identification, attitudes toward abortion, and attitudes about sexual morality. In addition, this indicator provides a means to understand variation within religious traditions. Views of God's character provide a straightforward way to describe religious differences and an efficient means to demonstrate how religion affects the world.

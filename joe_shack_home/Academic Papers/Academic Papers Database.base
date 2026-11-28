@@ -21,7 +21,7 @@ views:
       - hypotheses supported?
     sort:
       - property: year
-        direction: DESC
+        direction: ASC
     columnSize:
       note.author: 385
       note.journal: 308

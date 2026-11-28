@@ -3,10 +3,9 @@ title: "How to Conduct a Mixed Methods Study: Recent Trends in a Rapidly Growing
 author: Mario Luis Small
 year: 2011
 journal: Annual Review of Sociology
-type: Article
+type: article
 study type: Theory - Methodology
 ---
-[Zotero entry](zotero://select/items/@smallHowConductMixed2011)
 **Tags**: #soc513 #week11 #mixed_methods #methodology #paper_belief_demons_trump_support 
 ## Abstract
 The present article selectively reviews the large number of recent studies that have been described as based on mixed methods. I begin by discussing a body of work that has emerged to promote mixed methods research across the social sciences. I then review and critique empirical studies in each of two general approaches to mixed methods: mixed data–collection studies, which combine two or more kinds of data; and mixed data–analysis studies, which combine two or more analytical strategies, examine qualitative data with quantitative methods, or explore quantitative data with qualitative techniques. I argue that, although mixed methods research is by no means new, empirical studies today combine methods in more diverse and, at times, innovative ways. Nevertheless, important methodological tensions will likely surface as the research becomes more self-reflexive.

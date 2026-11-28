@@ -6,7 +6,7 @@ author:
   - Jens Ludwig
 year: 2024
 journal: National Bureau of Economic Research - Working Paper Series
-type: Article
+type: article
 study type: Quantitative
 sample size:
   - "113768"
@@ -30,7 +30,6 @@ dependent variable(s):
 main independent variable(s):
 hypotheses supported?:
 ---
-[Zotero entry](zotero://select/items/@stoddardPredictingPoliceMisconduct2024)
 **Tags**: #machine_learning #police_misconduct #postdoc_signaling_edovo 
 ## Abstract
 Whether police misconduct can be prevented depends partly on whether it can be predicted. We show police misconduct is partially predictable and that estimated misconduct risk is not simply an artifact of measurement error or a proxy for officer activity. We also show many officers at risk of on-duty misconduct have elevated off-duty risk too, suggesting a potential link between accountability and officer wellness. We show that targeting preventive interventions even with a simple prediction model – number of past complaints, which is not as predictive as machine learning but lower-cost to deploy – has marginal value of public funds of infinity.

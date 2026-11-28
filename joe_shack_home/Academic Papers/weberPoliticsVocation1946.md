@@ -3,14 +3,13 @@ title: Politics As A Vocation
 author: Max Weber
 year: 1946
 journal: From Max Weber - Essays In Sociology
-type: Book Section
+type: incollection
 original year: "1919"
 translator/editor:
   - Hans Heinrich Gerth
   - Charles Wright Mills
 study type: Theory
 ---
-[Zotero entry](zotero://select/items/@weberPoliticsVocation1946)
 **Tags**: #paper_belief_demons_trump_support 
 ## Notes
 1. A state is a human community that has successfully claimed the monopoly over the legitimate use of force within a given space.
