@@ -21,4 +21,4 @@ This repository uses a split-licensing model to separate code from non-code asse
   * Running the code or analyzing the data to report findings within a classroom or textbook setting is encouraged. Teachers can also share, adapt, or translate the non-code work into lecture slides, handouts, and assignments for students as long as they provide attribution. Similarly, educators can include the non-code work into free open textbooks. Please cite this repository and follow the terms of the GPL-3.0 license.
   * Any course (including for-profit courses) can link to the work.
   * For-profit courses, paid boot camps, paid Massive Open Online Courses (MOOCs), and other related for-profit educational endeavors must contact the author(s) for commercial licensing permission to use non-code materials.
-  * These notes are a plain-language summary of the full license text, and the full license text holds precedence in case of contradiction of conflicts of interpretation.
+  * These notes are a plain-language summary of the full license text, and the full license text holds precedence in cases where these notes contradict the full license.
